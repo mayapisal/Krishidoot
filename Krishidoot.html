@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishidoot Irrigation – Mist Cooling System |Satara-Maharashtra, Mapusa-Goa</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            ocean: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#0e7490',
+              800: '#155e75',
+              900: '#0f3f52',
+              950: '#082f49',
+            },
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle animated mist effect in hero */
+    @keyframes mistFloat {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.45; }
+      50% { transform: translateY(-14px) scale(1.04); opacity: 0.65; }
+    }
+    .mist-blob {
+      animation: mistFloat 8s ease-in-out infinite;
+    }
+    .mist-blob-delayed {
+      animation: mistFloat 11s ease-in-out infinite 2s;
+    }
+    /* Smooth custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f0f9ff; }
+    ::-webkit-scrollbar-thumb { background: #0e7490; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #0f3f52; }
+  </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-ocean-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ocean-700 to-ocean-500 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+            <i data-lucide="wind" class="w-5 h-5"></i>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-ocean-950">Krishidoot Irrigation</span>
+            <span class="block text-[11px] font-semibold uppercase tracking-wider text-ocean-600">Mist Cooling System • Goa</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-600">
+          <a href="#home" class="hover:text-ocean-700 transition-colors">Home</a>
+          <a href="#benefits" class="hover:text-ocean-700 transition-colors">Benefits</a>
+          <a href="#cost-specs" class="hover:text-ocean-700 transition-colors">Cost & Specs</a>
+          <a href="#portfolio" class="hover:text-ocean-700 transition-colors">Portfolio</a>
+          <a href="#request-quote" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ocean-700 text-white font-semibold shadow-sm hover:bg-ocean-800 transition-all hover:shadow">
+            <span>Request Quote</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-ocean-50 focus:outline-none" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-ocean-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-ocean-50 hover:text-ocean-700">Home</a>
+      <a href="#benefits" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-ocean-50 hover:text-ocean-700">Benefits</a>
+      <a href="#cost-specs" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-ocean-50 hover:text-ocean-700">Cost & Specs</a>
+      <a href="#portfolio" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-ocean-50 hover:text-ocean-700">Portfolio (Photos & Videos)</a>
+      <a href="#request-quote" class="mobile-link block px-4 py-3 mt-2 text-center rounded-xl bg-ocean-700 text-white font-semibold hover:bg-ocean-800">Request Free Quote</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-ocean-950 via-ocean-900 to-ocean-700 text-white py-20 sm:py-28 lg:py-32">
+    <!-- Decorative Mist Glows -->
+    <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-sky-300/20 blur-3xl mist-blob"></div>
+    <div class="pointer-events-none absolute bottom-0 right-0 w-[30rem] h-[30rem] rounded-full bg-cyan-200/15 blur-3xl mist-blob-delayed"></div>
+    <div class="pointer-events-none absolute top-1/3 right-1/4 w-64 h-64 rounded-full bg-gold-400/10 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-gold-400/40 text-gold-400 text-xs sm:text-sm font-semibold">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>"MADE BY BRAIN" • R&D-Based Advanced Mist System</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            AC-Like Cool Experience <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-200 to-gold-400">in the Open Air</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-sky-100 leading-relaxed max-w-2xl">
+            <strong class="text-gold-400">A Golden Opportunity for Hotels, Cafés &amp; Resorts in Goa!</strong><br />
+            Cooling + Savings + Style — High-Pressure Misting Fogger System engineered for superior open-air comfort.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#request-quote" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-500 text-ocean-950 font-bold text-base shadow-lg shadow-gold-500/20 hover:from-gold-500 hover:to-gold-600 transition-all hover:-translate-y-0.5">
+              <i data-lucide="calendar-check" class="w-5 h-5"></i>
+              <span>Request a Free Quote</span>
+            </a>
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/25 text-white font-semibold text-base hover:bg-white/20 transition-all">
+              <i data-lucide="play-circle" class="w-5 h-5"></i>
+              <span>View Our Installations</span>
+            </a>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-gold-400">3 Min</div>
+              <div class="text-xs sm:text-sm text-sky-100/80">Rapid Cooling</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-sky-200">₹11–12</div>
+              <div class="text-xs sm:text-sm text-sky-100/80">8 Hrs Power Cost</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white">Zero</div>
+              <div class="text-xs sm:text-sm text-sky-100/80">Wet Floors</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-ocean-900/60 backdrop-blur-sm">
+            <img
+              src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80"
+              onerror="this.src='https://placehold.co/800x600/0e7490/ffffff?text=Goa+Beach+Shack+Mist+Cooling'"
+              alt="Open-air resort mist cooling setup in Goa"
+              class="w-full h-72 sm:h-96 object-cover opacity-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-ocean-950/90 via-ocean-950/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-400 text-ocean-950 text-xs font-bold mb-2">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                Mapusa, Goa • After-Sales Service
+              </div>
+              <p class="text-white font-semibold text-lg">High-Pressure Misting Fogger System</p>
+              <p class="text-sky-200 text-sm">Ultra-fine mist evaporates instantly into the air.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== KEY BENEFITS SECTION ==================== -->
+  <section id="benefits" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-bold uppercase tracking-wider mb-3">
+          Research &amp; Development-Based
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-ocean-950 tracking-tight">
+          High-Tech Mist System for Superior Cooling
+        </h2>
+        <p class="mt-3 text-slate-600 text-base sm:text-lg">
+          Engineered with world-class components to give your guests a crisp, refreshing breeze even in peak Goan summers.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Benefit 1 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-ocean-700 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="gauge" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-ocean-600 uppercase tracking-wider">Benefit 01</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">World-Class Lefoo Brand Pump</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            High-Pressure Pump Technology from Lefoo delivers consistent, powerful atomization for maximum cooling efficiency.
+          </p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="timer" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-sky-600 uppercase tracking-wider">Benefit 02</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">Cools in Just 3 Minutes</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            Rapid temperature drop turns hot outdoor patios, shacks, and dining areas into comfortable cool zones almost instantly.
+          </p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-ocean-700 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="sun-snow" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-ocean-600 uppercase tracking-wider">Benefit 03</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">Works Where Fans &amp; Coolers Can't</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            Ordinary fans circulate hot air — the Krishidoot Mist Fogger actively cools open-air spaces where ACs cannot reach.
+          </p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="droplets" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Benefit 04</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">No Water Wastage – Anti-Drip</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            Precision anti-drip nozzles shut off cleanly with zero dripping, conserving water while keeping your space pristine.
+          </p>
+        </div>
+
+        <!-- Benefit 5 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-gold-500 text-ocean-950 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="cpu" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-gold-600 uppercase tracking-wider">Benefit 05</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">Top 3 SMPS Brands in the World</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            Built with globally trusted <strong>MEAN WELL, DELTA &amp; TDK-LAMBDA</strong> power supplies for unmatched durability and safety.
+          </p>
+        </div>
+
+        <!-- Benefit 6 -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-ocean-50/70 to-white border border-ocean-100 shadow-sm hover:shadow-md transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-cyan-600 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i data-lucide="cloud" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-bold text-cyan-600 uppercase tracking-wider">Benefit 06</span>
+          <h3 class="mt-1 text-lg font-bold text-ocean-950">No Wet Floors or Surfaces</h3>
+          <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+            Ultra-fine mist particles evaporate and mix directly into the air, keeping tables, guests, and flooring completely dry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BEST SUITED SPACES & COST SAVINGS ==================== -->
+  <section id="cost-specs" class="py-20 bg-gradient-to-b from-ocean-50 to-white border-y border-ocean-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Best Suited Spaces -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-600 text-xs font-bold uppercase tracking-wider">
+            Ideal Applications
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-ocean-950 tracking-tight">
+            Best Suited for These Spaces
+          </h2>
+          <p class="text-slate-600 text-base">
+            Elevate guest satisfaction and extend your outdoor seating hours across all hospitality and residential venues in Goa.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-ocean-100 shadow-sm">
+              <div class="w-11 h-11 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center shrink-0">
+                <i data-lucide="umbrella" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ocean-950">Beach Shacks</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Cool oceanfront dining all afternoon.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-ocean-100 shadow-sm">
+              <div class="w-11 h-11 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center shrink-0">
+                <i data-lucide="building-2" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ocean-950">Resorts &amp; Hotels</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Poolsides, lobbies &amp; garden lounges.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-ocean-100 shadow-sm">
+              <div class="w-11 h-11 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center shrink-0">
+                <i data-lucide="coffee" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ocean-950">Open-Air Cafés &amp; Restaurants</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Keep tables full even during peak heat.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-ocean-100 shadow-sm">
+              <div class="w-11 h-11 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center shrink-0">
+                <i data-lucide="trees" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ocean-950">Villas &amp; Private Lawns</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Luxury outdoor living &amp; garden parties.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cost Savings Highlight Cards -->
+        <div class="lg:col-span-6 space-y-5">
+          <!-- Electricity Cost Card -->
+          <div class="relative overflow-hidden p-7 rounded-3xl bg-gradient-to-br from-ocean-900 to-ocean-700 text-white shadow-xl">
+            <div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-gold-400/20 blur-2xl"></div>
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-gold-400 text-xs font-bold uppercase tracking-wider mb-3">
+                  <i data-lucide="zap" class="w-3.5 h-3.5"></i> Electricity Cost
+                </span>
+                <div class="text-3xl sm:text-4xl font-extrabold text-white">₹11 – ₹12 <span class="text-base font-medium text-sky-200">/ day</span></div>
+                <p class="mt-2 text-sky-100 text-sm sm:text-base">
+                  Consumes <strong>only 1.5 units per day for 8 hours</strong> of continuous cooling!
+                </p>
+              </div>
+              <div class="w-14 h-14 rounded-2xl bg-gold-400 text-ocean-950 flex items-center justify-center shrink-0 shadow-lg">
+                <i data-lucide="indian-rupee" class="w-7 h-7"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Maintenance Cost Card -->
+          <div class="p-7 rounded-3xl bg-white border-2 border-ocean-200 shadow-md">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-3">
+                  <i data-lucide="wrench" class="w-3.5 h-3.5"></i> Maintenance Cost
+                </span>
+                <div class="text-3xl sm:text-4xl font-extrabold text-ocean-950">Only ₹90 <span class="text-base font-medium text-slate-500">/ 3 months</span></div>
+                <p class="mt-2 text-slate-600 text-sm sm:text-base">
+                  Simple <strong>filter cartridge replacement every 3 months</strong> — keeping your system running like new.
+                </p>
+              </div>
+              <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-7 h-7"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO (PHOTOS & VIDEOS) ==================== -->
+  <section id="portfolio" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-bold uppercase tracking-wider mb-3">
+            Completed Projects
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-ocean-950 tracking-tight">
+            Client Installations Gallery
+          </h2>
+          <p class="mt-2 text-slate-600 max-w-2xl">
+            Explore real photos and videos of our mist cooling systems across Goa. Like and rate your favorite installations!
+          </p>
+        </div>
+
+        <!-- Upload Own Photo/Video Button -->
+        <div class="flex flex-wrap items-center gap-3">
+          <input type="file" id="mediaUploadInput" accept="image/*,video/*" class="hidden" />
+          <button id="openUploadModalBtn" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-ocean-700 to-ocean-600 text-white font-semibold text-sm shadow-md hover:from-ocean-800 hover:to-ocean-700 transition-all">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+            <span>+ Add Your Photo / Video</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex items-center gap-2 mb-8 border-b border-slate-200 pb-4 overflow-x-auto">
+        <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-ocean-700 text-white shadow-sm transition-all">
+          All Installations
+        </button>
+        <button data-filter="photo" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ocean-50 hover:text-ocean-700 transition-all">
+          Photos
+        </button>
+        <button data-filter="video" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ocean-50 hover:text-ocean-700 transition-all">
+          Videos
+        </button>
+      </div>
+
+      <!-- Gallery Grid (Rendered via JS) -->
+      <div id="portfolioGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== REQUEST QUOTE FORM ==================== -->
+  <section id="request-quote" class="py-20 bg-gradient-to-br from-ocean-950 via-ocean-900 to-ocean-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <!-- Left Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-400 text-xs font-bold uppercase tracking-wider">
+            Free Site Assessment
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+            Request a Quote for Your Space
+          </h2>
+          <p class="text-sky-100 leading-relaxed">
+            Ready to bring AC-like comfort to your open-air venue? Share your details below and our team in Mapusa, Goa will get back to you with a tailored proposal.
+          </p>
+
+          <div class="space-y-4 pt-4">
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="w-11 h-11 rounded-xl bg-gold-400 text-ocean-950 flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-sky-200">Direct Call / WhatsApp</div>
+                <a href="tel:8888699845" class="text-lg font-bold text-white hover:text-gold-400 transition-colors">8888699845</a>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="w-11 h-11 rounded-xl bg-sky-400 text-ocean-950 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-sky-200">After-Sales Service Center</div>
+                <div class="text-base font-bold text-white">Krishidoot Irrigation, Mapusa, Goa</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="w-11 h-11 rounded-xl bg-white/20 text-white flex items-center justify-center shrink-0">
+                <i data-lucide="file-text" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-sky-200">GSTIN / UIN</div>
+                <div class="text-base font-mono font-bold text-white">27BWTPK7859R2ZZ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Card -->
+        <div class="lg:col-span-7">
+          <form id="quoteForm" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5">
+            <h3 class="text-xl font-bold text-ocean-950 mb-2">Service Inquiry Form</h3>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                <input type="text" id="fullName" required placeholder="e.g., Rohan Desai"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Company / Business Name *</label>
+                <input type="text" id="companyName" required placeholder="e.g., Sea Breeze Café"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Location / City *</label>
+                <input type="text" id="location" required placeholder="e.g., Mapusa, Calangute, Panaji"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Contact Number *</label>
+                <input type="tel" id="contactNo" required pattern="[0-9+\-\s]{10,15}" placeholder="e.g., 8888699845"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Email ID *</label>
+                <input type="email" id="emailId" required placeholder="e.g., info@yourbusiness.com"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1.5">Space Type *</label>
+                <select id="spaceType" required
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm">
+                  <option value="">Select space type...</option>
+                  <option value="Beach Shack">Beach Shack</option>
+                  <option value="Resort / Hotel">Resort / Hotel</option>
+                  <option value="Open-Air Café / Restaurant">Open-Air Café / Restaurant</option>
+                  <option value="Villa / Private Lawn">Villa / Private Lawn</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Message / Approximate Area Size (sq. ft.)</label>
+              <textarea id="message" rows="3" placeholder="Tell us about your outdoor area size, seating capacity, or any questions..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-ocean-600 focus:ring-2 focus:ring-ocean-200 outline-none transition-all text-sm resize-none"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-xl bg-gradient-to-r from-ocean-700 to-ocean-600 text-white font-bold text-base shadow-lg hover:from-ocean-800 hover:to-ocean-700 transition-all">
+              <i data-lucide="send" class="w-5 h-5"></i>
+              <span>Submit Inquiry &amp; Request Quote</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-ocean-950 text-sky-200/80 border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <h4 class="text-white font-extrabold text-lg">Krishidoot Irrigation – Mist Cooling System</h4>
+          <p class="text-sm mt-2 text-sky-200/70">"MADE BY BRAIN" — High-Pressure Misting Fogger System delivering AC-like comfort in open air.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-2">After-Sales Service</h4>
+          <p class="text-sm">Krishidoot Irrigation, Mapusa, Goa</p>
+          <p class="text-sm mt-1">
+            Contact: <a href="tel:8888699845" class="text-gold-400 font-semibold hover:underline">8888699845</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-2">Business Registration</h4>
+          <p class="text-sm font-mono text-white">GSTIN/UIN: 27BWTPK7859R2ZZ</p>
+        </div>
+      </div>
+      <div class="pt-6 text-center text-xs text-sky-200/60">
+        &copy; <span id="currentYear"></span> Krishidoot Irrigation, Mapusa, Goa. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== UPLOAD DETAILS MODAL ==================== -->
+  <div id="uploadModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-ocean-950">Add Photo or Video</h3>
+        <button id="closeUploadModalBtn" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-500">Preview your local installation photo or video directly in the gallery (client-side preview).</p>
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Installation Title *</label>
+          <input type="text" id="uploadTitle" placeholder="e.g., Sunset Lounge – Calangute" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-ocean-600 outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Location *</label>
+          <input type="text" id="uploadLocation" placeholder="e.g., Calangute, Goa" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-ocean-600 outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Select Photo or Video *</label>
+          <input type="file" id="uploadFileInput" accept="image/*,video/*" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-ocean-50 file:text-ocean-700 hover:file:bg-ocean-100" />
+        </div>
+      </div>
+      <button id="confirmUploadBtn" class="w-full py-3 rounded-xl bg-ocean-700 text-white font-semibold text-sm hover:bg-ocean-800 transition-colors">
+        Add to Gallery
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== VIDEO PREVIEW MODAL ==================== -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="relative bg-ocean-950 rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-white/15">
+      <div class="flex items-center justify-between px-5 py-3 border-b border-white/10">
+        <h3 id="videoModalTitle" class="text-white font-semibold text-sm sm:text-base truncate">Installation Video</h3>
+        <button id="closeVideoModalBtn" class="p-1.5 rounded-lg text-sky-200 hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="videoModalBody" class="bg-black flex items-center justify-center min-h-[260px]"></div>
+    </div>
+  </div>
+
+  <!-- ==================== QUOTE CONFIRMATION MODAL ==================== -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean-950/75 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl text-center space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+        <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+      </div>
+      <h3 class="text-xl font-extrabold text-ocean-950">Inquiry Received!</h3>
+      <p class="text-sm text-slate-600">Thank you for contacting <strong>Krishidoot Irrigation</strong>. Here is a summary of your request:</p>
+      <div id="confirmSummary" class="text-left bg-ocean-50 border border-ocean-100 rounded-2xl p-4 text-xs sm:text-sm space-y-1.5 text-slate-700"></div>
+      <div class="flex flex-col sm:flex-row gap-3 pt-2">
+        <a id="whatsappLink" href="#" target="_blank" rel="noopener"
+          class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 text-white font-semibold text-sm hover:bg-emerald-700 transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4"></i> Send via WhatsApp
+        </a>
+        <button id="closeConfirmModalBtn" class="py-3 px-5 rounded-xl bg-slate-100 text-slate-700 font-semibold text-sm hover:bg-slate-200 transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // Initialize Lucide icons & footer year
+    lucide.createIcons();
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Default Portfolio Items
+    const defaultPortfolio = [
+      {
+        id: 'baga-shack',
+        type: 'photo',
+        title: 'Beach Shack Cooling Setup',
+        location: 'Baga Beach, Goa',
+        src: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        likes: 28,
+        liked: false,
+        ratings: [5, 5, 4, 5],
+        userRating: 0
+      },
+      {
+        id: 'panaji-cafe',
+        type: 'photo',
+        title: 'Open-Air Café Mist Line',
+        location: 'Panaji, Goa',
+        src: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80',
+        likes: 19,
+        liked: false,
+        ratings: [5, 4, 5],
+        userRating: 0
+      },
+      {
+        id: 'candolim-resort',
+        type: 'video',
+        title: 'Resort Poolside Mist Demo',
+        location: 'Candolim, Goa',
+        thumb: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80',
+        src: '', // Demo video preview message if no uploaded video file
+        likes: 34,
+        liked: false,
+        ratings: [5, 5, 5, 4],
+        userRating: 0
+      },
+      {
+        id: 'assagao-villa',
+        type: 'photo',
+        title: 'Private Villa Lawn System',
+        location: 'Assagao, Goa',
+        src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
+        likes: 22,
+        liked: false,
+        ratings: [4, 5, 5],
+        userRating: 0
+      }
+    ];
+
+    // Load persisted likes/ratings from localStorage
+    const STORAGE_KEY = 'krishidoot_portfolio_state_v1';
+    let savedState = {};
+    try {
+      savedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {
+      savedState = {};
+    }
+
+    let portfolioItems = defaultPortfolio.map(item => {
+      if (savedState[item.id]) {
+        return { ...item, ...savedState[item.id] };
+      }
+      return item;
+    });
+
+    function savePortfolioState() {
+      const stateToSave = {};
+      portfolioItems.forEach(item => {
+        if (!item.isLocalUpload) {
+          stateToSave[item.id] = {
+            likes: item.likes,
+            liked: item.liked,
+            ratings: item.ratings,
+            userRating: item.userRating
+          };
+        }
+      });
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(stateToSave));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function getAvgRating(ratings) {
+      if (!ratings || ratings.length === 0) return '0.0';
+      const sum = ratings.reduce((a, b) => a + b, 0);
+      return (sum / ratings.length).toFixed(1);
+    }
+
+    let currentFilter = 'all';
+    const portfolioGrid = document.getElementById('portfolioGrid');
+
+    function renderPortfolio() {
+      const filtered = portfolioItems.filter(item => currentFilter === 'all' || item.type === currentFilter);
+      portfolioGrid.innerHTML = filtered.map(item => {
+        const avg = getAvgRating(item.ratings);
+        const isVideo = item.type === 'video';
+        const thumbUrl = isVideo ? (item.thumb || '') : item.src;
+
+        const starsHtml = [1, 2, 3, 4, 5].map(star => `
+          <button type="button" onclick="rateItem('${item.id}', ${star})" class="focus:outline-none transition-transform hover:scale-125" title="Rate ${star} star${star > 1 ? 's' : ''}">
+            <svg class="w-4 h-4 ${star <= item.userRating ? 'text-gold-400 fill-gold-400' : 'text-slate-300'}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </button>
+        `).join('');
+
+        return `
+          <div class="group bg-white rounded-2xl border border-ocean-100 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col">
+            <div class="relative h-52 bg-ocean-900 overflow-hidden cursor-pointer" onclick="${isVideo ? `openVideoModal('${item.id}')` : ''}">
+              ${thumbUrl
+                ? `<img src="${thumbUrl}" onerror="this.src='https://placehold.co/600x400/0e7490/ffffff?text=${encodeURIComponent(item.title)}'" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />`
+                : `<video src="${item.src}" class="w-full h-full object-cover"></video>`
+              }
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${isVideo ? 'bg-gold-400 text-ocean-950' : 'bg-white/90 text-ocean-900'} shadow">
+                ${isVideo ? 'Video' : 'Photo'}
+              </div>
+              ${isVideo ? `
+                <div class="absolute inset-0 bg-ocean-950/30 flex items-center justify-center group-hover:bg-ocean-950/45 transition-colors">
+                  <div class="w-12 h-12 rounded-full bg-white/90 text-ocean-900 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                    <i data-lucide="play" class="w-5 h-5 ml-0.5 fill-ocean-900"></i>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+              <div>
+                <h3 class="font-bold text-ocean-950 text-base leading-snug">${item.title}</h3>
+                <p class="text-xs text-slate-500 flex items-center gap-1 mt-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-ocean-600"></i> ${item.location}
+                </p>
+              </div>
+              <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                <!-- Like Button -->
+                <button type="button" onclick="toggleLike('${item.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-colors ${item.liked ? 'bg-rose-50 text-rose-600' : 'bg-slate-50 text-slate-600 hover:bg-rose-50 hover:text-rose-500'}">
+                  <svg class="w-4 h-4 ${item.liked ? 'fill-rose-500 text-rose-500' : ''}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                  </svg>
+                  <span>${item.likes}</span>
+                </button>
+                <!-- 5-Star Rating -->
+                <div class="flex items-center gap-1.5">
+                  <div class="flex items-center gap-0.5">${starsHtml}</div>
+                  <span class="text-xs font-bold text-slate-700">${avg}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    // Filter Buttons
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ocean-50 hover:text-ocean-700 transition-all';
+        });
+        btn.className = 'filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-ocean-700 text-white shadow-sm transition-all';
+        currentFilter = btn.dataset.filter;
+        renderPortfolio();
+      });
+    });
+
+    // Global handlers for Like & Rate
+    window.toggleLike = function(id) {
+      const item = portfolioItems.find(i => i.id === id);
+      if (!item) return;
+      item.liked = !item.liked;
+      item.likes += item.liked ? 1 : -1;
+      savePortfolioState();
+      renderPortfolio();
+    };
+
+    window.rateItem = function(id, star) {
+      const item = portfolioItems.find(i => i.id === id);
+      if (!item) return;
+      if (item.userRating === 0) {
+        item.ratings.push(star);
+      } else {
+        item.ratings[item.ratings.length - 1] = star;
+      }
+      item.userRating = star;
+      savePortfolioState();
+      renderPortfolio();
+    };
+
+    // Video Preview Modal
+    const videoModal = document.getElementById('videoModal');
+    const videoModalTitle = document.getElementById('videoModalTitle');
+    const videoModalBody = document.getElementById('videoModalBody');
+    window.openVideoModal = function(id) {
+      const item = portfolioItems.find(i => i.id === id);
+      if (!item) return;
+      videoModalTitle.textContent = `${item.title} — ${item.location}`;
+      if (item.src) {
+        videoModalBody.innerHTML = `<video src="${item.src}" controls autoplay class="w-full max-h-[70vh]"></video>`;
+      } else {
+        videoModalBody.innerHTML = `
+          <div class="p-10 text-center text-sky-100 space-y-3">
+            <p class="text-lg font-bold text-white">Sample Installation Video Preview</p>
+            <p class="text-sm text-sky-200/80 max-w-md mx-auto">Use the <strong>"+ Add Your Photo / Video"</strong> button to upload and preview your actual installation videos right here!</p>
+          </div>
+        `;
+      }
+      videoModal.classList.remove('hidden');
+      videoModal.classList.add('flex');
+    };
+    document.getElementById('closeVideoModalBtn').addEventListener('click', () => {
+      videoModalBody.innerHTML = '';
+      videoModal.classList.add('hidden');
+      videoModal.classList.remove('flex');
+    });
+
+    // Upload Photo / Video Modal
+    const uploadModal = document.getElementById('uploadModal');
+    document.getElementById('openUploadModalBtn').addEventListener('click', () => {
+      uploadModal.classList.remove('hidden');
+      uploadModal.classList.add('flex');
+    });
+    document.getElementById('closeUploadModalBtn').addEventListener('click', () => {
+      uploadModal.classList.add('hidden');
+      uploadModal.classList.remove('flex');
+    });
+    document.getElementById('confirmUploadBtn').addEventListener('click', () => {
+      const title = document.getElementById('uploadTitle').value.trim();
+      const location = document.getElementById('uploadLocation').value.trim();
+      const fileInput = document.getElementById('uploadFileInput');
+      const file = fileInput.files[0];
+
+      if (!title || !location || !file) {
+        return;
+      }
+
+      const objectUrl = URL.createObjectURL(file);
+      const isVideo = file.type.startsWith('video/');
+
+      portfolioItems.unshift({
+        id: 'local-' + Date.now(),
+        type: isVideo ? 'video' : 'photo',
+        title,
+        location,
+        src: objectUrl,
+        thumb: isVideo ? '' : objectUrl,
+        likes: 1,
+        liked: false,
+        ratings: [5],
+        userRating: 0,
+        isLocalUpload: true
+      });
+
+      document.getElementById('uploadTitle').value = '';
+      document.getElementById('uploadLocation').value = '';
+      fileInput.value = '';
+      uploadModal.classList.add('hidden');
+      uploadModal.classList.remove('flex');
+      renderPortfolio();
+    });
+
+    // Initial render
+    renderPortfolio();
+
+    // Request Quote Form Submission
+    const quoteForm = document.getElementById('quoteForm');
+    const confirmModal = document.getElementById('confirmModal');
+    const confirmSummary = document.getElementById('confirmSummary');
+    const whatsappLink = document.getElementById('whatsappLink');
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fullName = document.getElementById('fullName').value.trim();
+      const companyName = document.getElementById('companyName').value.trim();
+      const location = document.getElementById('location').value.trim();
+      const contactNo = document.getElementById('contactNo').value.trim();
+      const emailId = document.getElementById('emailId').value.trim();
+      const spaceType = document.getElementById('spaceType').value;
+      const message = document.getElementById('message').value.trim();
+
+      confirmSummary.innerHTML = `
+        <div><strong>Name:</strong> ${fullName}</div>
+        <div><strong>Business:</strong> ${companyName}</div>
+        <div><strong>Location:</strong> ${location}</div>
+        <div><strong>Contact:</strong> ${contactNo}</div>
+        <div><strong>Email:</strong> ${emailId}</div>
+        <div><strong>Space Type:</strong> ${spaceType}</div>
+        ${message ? `<div><strong>Notes:</strong> ${message}</div>` : ''}
+      `;
+
+      const waText = encodeURIComponent(
+        `Hello Krishidoot Irrigation, I'd like a quote for the Mist Cooling System.\n` +
+        `Name: ${fullName}\nBusiness: ${companyName}\nLocation: ${location}\nContact: ${contactNo}\nSpace Type: ${spaceType}\nNotes: ${message || 'N/A'}`
+      );
+      whatsappLink.href = `https://wa.me/918888699845?text=${waText}`;
+
+      confirmModal.classList.remove('hidden');
+      confirmModal.classList.add('flex');
+      quoteForm.reset();
+    });
+
+    document.getElementById('closeConfirmModalBtn').addEventListener('click', () => {
+      confirmModal.classList.add('hidden');
+      confirmModal.classList.remove('flex');
+    });
+  </script>
+</body>
+</html>
